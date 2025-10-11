@@ -1,6 +1,11 @@
-Class Dice
+class Dice
+  attr_accessor :value
+  
+  def initialize
+    roll
+  end
+
   def roll
-    rand(1, 6)
+    @value = rand(1..6)
   end
 end
-pp dice
