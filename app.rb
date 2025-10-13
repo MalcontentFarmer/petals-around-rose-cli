@@ -1,23 +1,25 @@
-require "./dice"
-
 class Game
+    PETAL_VALUES = {
+    1 => 0,
+    2 => 0,
+    3 => 2,
+    4 => 0,
+    5 => 4,
+    6 => 0
+  }.freeze
+  
   attr_accessor :dice
 
-  def initialize
-    @dice = Array.new(5) {Dice.new}
-  end
-
-  def roll_dice
-    @dice.each do |die|
-      die.roll
-    end
+  def initialize(num_dice)
+    @dice = Array.new(num_dice) {rand(1..6)}
   end
 
   def display_roll
-    @dice.map { |die| "#{die.value}" }
+    puts "You rolled:"
+    print @dice.map { |die| "#{die}" }
   end
 
   def petals_count
-    @dice.sum { |die| [3, 5].include?(die.value) ? 2 : 0}
+    @dice.sum { |die| PETAL_VALUES[die] }
   end
 end
