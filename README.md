@@ -1,7 +1,5 @@
-# ruby-sandox
+# Petals Around the Rose CLI
+This is a Command Line Interface app that simulates the dice-based brainteaser, Petals Around the Rose.
 
-Use this repository as a workspace to experiment in `irb` terminals, write Ruby code in the editor, and save your notes to GitHub by committing and pushing.
-
-- Ruby version: `3.2.1`
-
-Some rights reserved — see [LICENSE.txt](LICENSE.txt)
+## Usage
+Run ruby cli.rb to begin the game. Answer the prompts to play.
