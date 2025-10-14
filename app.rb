@@ -15,8 +15,8 @@ class Game
   end
 
   def display_roll
-    puts "You rolled:"
-    print @dice.map { |die| "#{die}" }
+    print "You rolled:"
+    pp @dice.map { |die| "#{die}" }
   end
 
   def petals_count
